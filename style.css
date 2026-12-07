@@ -1,0 +1,41 @@
+*{box-sizing:border-box;margin:0}
+:root{--bg:#111;--fg:#fff;--mute:#a8a8a8}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--mute);font:400 1.25rem/1.5 "Barlow Semi Condensed","DIN Condensed",Arial Narrow,sans-serif;min-height:100vh;display:flex;flex-direction:column}
+a{color:inherit;text-decoration:none}
+header{display:flex;align-items:center;justify-content:space-between;padding:2.2rem 2.5rem;position:relative}
+nav{display:flex;gap:1.6rem;z-index:1}
+nav a{font-size:1.25rem;letter-spacing:.02em;color:var(--mute)}
+nav a:hover,nav a.on{color:var(--fg)}
+.brand{position:absolute;left:0;right:0;text-align:center;color:var(--fg);font-weight:700;font-size:1.75rem;pointer-events:none}
+.brand{pointer-events:auto;width:max-content;margin:auto}
+main{flex:1;padding:3rem 2.5rem 4rem}
+h1{color:var(--fg);font-weight:400;font-size:2.3rem;text-align:center;letter-spacing:.02em}
+.sub{text-align:center;margin:1rem 0 3rem}
+.text{text-align:center;margin:2.2rem auto 0;max-width:60ch}
+.text a:hover{color:var(--fg)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-top:0}
+h1+.text{margin-top:3rem}
+.grid img,.card{width:100%;display:block}
+.card{position:relative;aspect-ratio:16/9;overflow:hidden;background:#1b1b1b}
+.card img{height:100%;object-fit:cover;transition:opacity .3s}
+.cap{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--fg);text-align:center;opacity:0;background:rgba(17,17,17,.78);transition:opacity .3s;padding:1rem}
+.cap b{font-weight:400;font-size:1.9rem}.cap i{font-style:normal;color:var(--mute)}
+.card:hover .cap,.card:focus-visible .cap,.card.soon .cap{opacity:1}
+.card.soon{background:#161616;cursor:default}
+.cv{display:block;width:min(100%,820px);margin:4rem auto 0}
+.back{text-align:center;margin-top:3rem}.back a:hover{color:var(--fg)}
+footer{text-align:center;padding:2rem;font-size:1rem}
+.up{position:fixed;right:1.5rem;bottom:1.5rem;width:3rem;height:3rem;border-radius:50%;background:#333;color:var(--mute);display:grid;place-items:center;font-size:1.5rem}
+.up:hover{color:var(--fg)}
+a:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
+@media(max-width:760px){
+header{flex-direction:column-reverse;gap:1.2rem;padding:1.5rem 1.2rem}
+.brand{position:static;font-size:1.4rem}
+main{padding:2rem 0 3rem}
+h1,.sub,.text,.back{padding:0 1.2rem}
+.grid{grid-template-columns:1fr}
+.cap{opacity:1;background:linear-gradient(transparent 50%,rgba(17,17,17,.85))}
+.cap{justify-content:flex-end}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
