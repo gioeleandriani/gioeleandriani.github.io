@@ -1,7 +1,9 @@
+@font-face{font-family:"DIN";font-weight:400;font-display:swap;src:local("D-DIN Condensed"),url(fonts/din-regular.woff2) format("woff2"),url(fonts/din-regular.woff) format("woff"),url(fonts/din-regular.otf) format("opentype"),url(fonts/din-regular.ttf) format("truetype")}
+@font-face{font-family:"DIN";font-weight:700;font-display:swap;src:local("D-DIN Condensed Bold"),url(fonts/din-bold.woff2) format("woff2"),url(fonts/din-bold.woff) format("woff"),url(fonts/din-bold.otf) format("opentype"),url(fonts/din-bold.ttf) format("truetype")}
 *{box-sizing:border-box;margin:0}
 :root{--bg:#111;--fg:#fff;--mute:#a8a8a8}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--mute);font:400 1.25rem/1.5 "Barlow Semi Condensed","DIN Condensed",Arial Narrow,sans-serif;min-height:100vh;display:flex;flex-direction:column}
+body{background:var(--bg);color:var(--mute);font:400 1.25rem/1.5 "DIN","Barlow Semi Condensed","DIN Condensed",Arial Narrow,sans-serif;min-height:100vh;display:flex;flex-direction:column}
 a{color:inherit;text-decoration:none}
 header{display:flex;align-items:center;justify-content:space-between;padding:2.2rem 2.5rem;position:relative}
 nav{display:flex;gap:1.6rem;z-index:1}
