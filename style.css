@@ -28,12 +28,15 @@ h1+.text{margin-top:3rem}
 .cv{display:block;width:min(100%,51.25rem);margin:4rem auto 0}
 .back{text-align:center;margin-top:3rem}.back a:hover{color:var(--fg)}
 main:has(.profile){display:flex;flex-direction:column;padding-bottom:0}
-.profile{display:grid;grid-template-columns:14.5rem auto;gap:4rem;width:fit-content;max-width:100%;margin:auto;padding:3rem 0}
-.profile img{display:block;width:14.5rem;aspect-ratio:232/296;object-fit:cover;border:0.25rem solid #fff;box-sizing:border-box}
-.bio{display:flex;flex-direction:column;justify-content:space-between;color:var(--fg);line-height:1.6875rem}
+.profile{display:grid;grid-template-columns:16.9rem auto;gap:4rem;width:fit-content;max-width:100%;margin:auto;padding:3rem 0}
+.profile img{display:block;width:16.9rem;aspect-ratio:232/296;object-fit:cover;border:0.25rem solid #fff;box-sizing:border-box}
+.bio{display:flex;flex-direction:column;color:var(--fg);line-height:1.6875rem}
 .bio p{margin:0 0 1.6875rem}.bio-text p:last-child{margin:0}
-.bio .dl{margin:0;color:var(--mute)}.bio .dl a:hover{color:var(--fg)}
-@media(max-width:1000px){.profile{grid-template-columns:14.5rem minmax(0,1fr);width:100%;max-width:56.25rem}.profile br{display:none}}
+.info{list-style:none;padding:0;margin:3.2rem 0 0}
+.info li{display:grid;grid-template-columns:2.8rem auto;align-items:center;height:1.75rem}
+.info svg{width:1rem;height:1.1rem;margin-left:.1rem;color:var(--fg);fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.info a:hover{color:var(--fg)}.info .dl a{color:var(--mute)}.info .dl a:hover{color:var(--fg)}
+@media(max-width:1000px){.profile{grid-template-columns:16.9rem minmax(0,1fr);width:100%;max-width:56.25rem}.profile br{display:none}}
 @media(max-width:720px){.profile{grid-template-columns:1fr;gap:2rem;padding:2rem 1.2rem}}
 footer{text-align:center;padding:2rem;font-size:1rem}
 .up{position:fixed;right:1.5rem;bottom:1.5rem;width:3rem;height:3rem;border-radius:50%;background:#333;color:var(--mute);display:grid;place-items:center;font-size:1.5rem}
