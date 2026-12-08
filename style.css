@@ -27,13 +27,14 @@ h1+.text{margin-top:3rem}
 .card.soon{background:#161616;cursor:default}
 .cv{display:block;width:min(100%,51.25rem);margin:4rem auto 0}
 .back{text-align:center;margin-top:3rem}.back a:hover{color:var(--fg)}
-.profile{display:grid;grid-template-columns:14.5rem auto;gap:4rem;width:fit-content;max-width:100%;margin:12rem auto 0}
+main:has(.profile){display:flex;flex-direction:column;padding-bottom:0}
+.profile{display:grid;grid-template-columns:14.5rem auto;gap:4rem;width:fit-content;max-width:100%;margin:auto;padding:3rem 0}
 .profile img{display:block;width:14.5rem;aspect-ratio:232/296;object-fit:cover;border:0.25rem solid #fff;box-sizing:border-box}
 .bio{display:flex;flex-direction:column;justify-content:space-between;color:var(--fg);line-height:1.6875rem}
 .bio p{margin:0 0 1.6875rem}.bio-text p:last-child{margin:0}
 .bio .dl{margin:0;color:var(--mute)}.bio .dl a:hover{color:var(--fg)}
 @media(max-width:1000px){.profile{grid-template-columns:14.5rem minmax(0,1fr);width:100%;max-width:56.25rem}.profile br{display:none}}
-@media(max-width:720px){.profile{grid-template-columns:1fr;gap:2rem;margin-top:3rem;padding:0 1.2rem}}
+@media(max-width:720px){.profile{grid-template-columns:1fr;gap:2rem;padding:2rem 1.2rem}}
 footer{text-align:center;padding:2rem;font-size:1rem}
 .up{position:fixed;right:1.5rem;bottom:1.5rem;width:3rem;height:3rem;border-radius:50%;background:#333;color:var(--mute);display:grid;place-items:center;font-size:1.5rem}
 .up:hover{color:var(--fg)}
