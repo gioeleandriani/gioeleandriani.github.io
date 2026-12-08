@@ -54,3 +54,7 @@ h1,.sub,.desc,.text,.back{padding:0 1.2rem}
 .cap{justify-content:flex-end}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.grid.mix{grid-template-columns:repeat(6,1fr)}
+.grid.mix img{grid-column:span 2}
+.grid.mix img:nth-child(n+4){grid-column:span 3}
+@media(max-width:720px){.grid.mix{grid-template-columns:1fr}.grid.mix img,.grid.mix img:nth-child(n+4){grid-column:auto}}
