@@ -27,9 +27,13 @@ h1+.text{margin-top:3rem}
 .card.soon{background:#161616;cursor:default}
 .cv{display:block;width:min(100%,820px);margin:4rem auto 0}
 .back{text-align:center;margin-top:3rem}.back a:hover{color:var(--fg)}
-.profile{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:3.5rem;align-items:center;max-width:1000px;margin:3.5rem auto 0}
-.profile img{width:100%;display:block}
-.profile .dl{margin-top:2rem}.profile .dl a:hover{color:var(--fg)}
+.profile{display:grid;grid-template-columns:232px auto;gap:64px;width:fit-content;max-width:100%;margin:12rem auto 0}
+.profile img{display:block;width:232px;aspect-ratio:232/296;object-fit:cover;border:4px solid #fff;box-sizing:border-box}
+.bio{display:flex;flex-direction:column;justify-content:space-between;color:var(--fg);line-height:27px}
+.bio p{margin:0 0 27px}.bio-text p:last-child{margin:0}
+.bio .dl{margin:0;color:var(--mute)}.bio .dl a:hover{color:var(--fg)}
+@media(max-width:1250px){.profile{grid-template-columns:232px minmax(0,1fr);width:100%;max-width:900px}.profile br{display:none}}
+@media(max-width:900px){.profile{grid-template-columns:1fr;gap:2rem;margin-top:3rem;padding:0 1.2rem}}
 footer{text-align:center;padding:2rem;font-size:1rem}
 .up{position:fixed;right:1.5rem;bottom:1.5rem;width:3rem;height:3rem;border-radius:50%;background:#333;color:var(--mute);display:grid;place-items:center;font-size:1.5rem}
 .up:hover{color:var(--fg)}
@@ -40,7 +44,6 @@ header{flex-direction:column-reverse;gap:1.2rem;padding:1.5rem 1.2rem}
 main{padding:2rem 0 3rem}
 h1,.sub,.text,.back{padding:0 1.2rem}
 .grid{grid-template-columns:1fr}
-.profile{grid-template-columns:1fr;gap:2rem;margin-top:2rem;padding:0 1.2rem}
 .cap{opacity:1;background:linear-gradient(transparent 50%,rgba(17,17,17,.85))}
 .cap{justify-content:flex-end}
 }
